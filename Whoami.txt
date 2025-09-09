@@ -1,0 +1,19 @@
+WhoAmI?
+
+Hello, I’m Islam Al Batsh — an independent cybersecurity researcher.
+
+I specialize in red teaming and exploitation, with over a decade of hands-on experience in offensive security.
+
+My journey began at just 10 years old, when I started experimenting with video game servers — exploiting them out of curiosity and fun. Over time, I realized that a game server isn’t so different from a company system. That insight pushed me into bug bounty programs and Capture the Flag (CTF) competitions, where I honed my real-world hacking skills.
+
+By 18, I founded my own cybersecurity company, which generated over $100K in its first year. Although it was successful, I chose to close it down for personal reasons.
+
+Today, I focus on independent work, where my research includes:
+
+🛡️ Red Teaming — simulating real-world adversaries
+
+⚔️ Exploitation — identifying and weaponizing vulnerabilities
+
+🕵️ WAF Evasion — bypassing web application firewalls to test true security posture
+
+🤖 Botting & Automation — building scrapers and custom bots to enhance reconnaissance, vulnerability discovery, and large-scale testing
